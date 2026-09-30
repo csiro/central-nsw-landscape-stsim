@@ -1,0 +1,20 @@
+state_class,code,DEA_L3,labels
+Agriculture:Crops or Pasture,11,111,CTV
+Agriculture:Fallow,12,111,CTV
+Agriculture:Salinised,13,111,CTV
+Agriculture:Unmanaged,14,111,CTV
+Eucalypt woodland:Exemplar,21,112,NTV
+Eucalypt woodland:Native pasture/grazing,22,112,NTV
+Eucalypt woodland:Native understorey,23,112,NTV
+Eucalypt woodland:Reveg/destocked pasture,24,112,NTV
+Eucalypt woodland:TSRs and road reserves,25,112,NTV
+Rivers:Disturbed,31,220,Water
+Rivers:Dry,32,220,Water
+Rivers:Flood damaged,33,220,Water
+Rivers:Managed flow,34,220,Water
+Rivers:Semi-disturbed,35,220,Water
+Rivers:Undisturbed,36,220,Water
+Rivers:Salinised river,37,220,Water
+Wetlands:Drought no crops,41,216,NS
+Wetlands:Dry cropping,42,220,Water
+Wetlands:Wet,43,220,Water

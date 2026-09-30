@@ -1,0 +1,15 @@
+R version used for corrected analyses: 4.6.1
+
+Required packages:
+rsyncrosim 2.1.13
+sensitivity 1.31.0
+dplyr
+tidyr
+purrr
+glue
+tibble
+readr
+ggplot2
+ggrepel
+stringr
+scales
