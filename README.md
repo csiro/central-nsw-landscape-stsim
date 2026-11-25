@@ -31,7 +31,7 @@ library and associated transition reference table.
 
 ## Repository structure
 
-```text
+```bash
 .
 |-- README.md
 |-- generate_model_inputs.py
@@ -175,31 +175,103 @@ A Conda environment specification is provided in `environment.yml`.
 
 Create the environment with:
 
-```text
+```bash
 conda env create -f environment.yml
 ```
 
 Activate it with:
 
-```text
+```bash
 conda activate stsim-landscape-modelling
 ```
 
 ### R and SyncroSim
 
-The corrected sensitivity analyses used:
+The sensitivity analyses were developed and run using:
 
-- R 4.6.1;
-- rsyncrosim 2.1.13;
-- sensitivity 1.31.0;
-- SyncroSim 3.1.9 Community Edition;
-- ST-Sim 4.5.1.
+- R 4.6.1
+- rsyncrosim 2.1.13
+- sensitivity 1.31.0
+- SyncroSim 3.1.9 Community Edition
+- ST-Sim 4.5.1
 
 The required R packages are listed in `sensitivity/R-packages.txt`.
 
-The repository scripts default to static-audit mode. Users must deliberately
-disable that setting before a script can modify a SyncroSim library or start
-model runs.
+#### Installing SyncroSim
+
+SyncroSim is developed and maintained by ApexRMS and must be obtained
+separately. It is not distributed with this repository.
+
+1. Visit the [SyncroSim download page](https://syncrosim.com/download/).
+2. Download the Windows installer. The reported analysis used SyncroSim
+   3.1.9; previous versions can be requested through the download page.
+3. Run the installer and follow the installation instructions.
+4. Open SyncroSim Studio.
+5. Create or sign in to a SyncroSim account and complete the activation
+   process.
+6. Ensure that your SyncroSim licence permits your intended use.
+
+Detailed installation instructions are available in the
+[SyncroSim documentation](https://docs.syncrosim.com/install/inst_windows.html).
+
+#### Installing ST-Sim
+
+ST-Sim is a SyncroSim package and must be installed separately from the
+main SyncroSim application.
+
+1. Open SyncroSim Studio.
+2. Select File > Local Packages.
+3. Select Install from Server.
+4. Find and select the ST-Sim package.
+5. Complete the installation and confirm that ST-Sim appears in the
+   installed package list.
+
+The reported analysis used ST-Sim 4.5.1. Users reproducing the analysis
+should use this version where available, rather than assuming that
+results will be identical with newer versions.
+
+See the [SyncroSim package installation guide](https://docs.syncrosim.com/learn/packages_manager.html)
+for further instructions, including installation from downloaded
+package files.
+
+#### Using the ST-Sim model libraries
+
+The model libraries are provided separately through the CSIRO Data
+Access Portal:
+
+- `model/NSW_Spatial_release.ssim`
+- `model/NSW_Nonspatial_release.ssim`
+
+After obtaining the model files, open them in SyncroSim Studio.
+
+The spatial library contains the BAU and Positive model configurations.
+The non-spatial library contains the `Sensitivity_Non_spatial` scenario
+used for transition screening and Morris sensitivity analysis.
+
+The model libraries retain the ST-Sim configuration used for the
+reported research. Users should check package compatibility before
+updating either library.
+
+#### Running the R sensitivity workflows
+
+Install the R packages listed in `sensitivity/R-packages.txt`.
+
+The sensitivity scripts use `rsyncrosim` to communicate with a locally
+installed SyncroSim application. SyncroSim must therefore be installed
+and accessible before model execution.
+
+Both repository scripts default to static-audit mode. This validates
+the configured analysis without starting model runs or modifying the
+SyncroSim library.
+
+Users must deliberately disable static-audit mode before running
+simulations. The analyses are computationally intensive and require
+the corresponding model libraries, transition data, and baseline
+checkpoints or sufficient resources to regenerate them.
+
+The reported analyses used a Windows virtual machine with up to eight
+SyncroSim multiprocessing jobs. Runtime and resource requirements may
+differ on other systems.
 
 ## Data availability
 
@@ -223,7 +295,7 @@ documented in:
 After obtaining the DAP release package, place the prepared inputs and
 regression references in the following locations.
 
-```text
+```bash
 data/
 |-- intermediate/
 |   |-- CLUM_NSS_CTCW_Ag_Riv.tif
@@ -263,7 +335,7 @@ creates its outputs there.
 
 Run the following command from the repository root:
 
-```text
+```bash
 python generate_model_inputs.py
 ```
 
@@ -277,7 +349,7 @@ modify the prepared inputs or regression references.
 
 Run the complete Python regression suite from the repository root:
 
-```text
+```bash
 pytest tests -v -s
 ```
 
@@ -291,7 +363,7 @@ The suite contains five tests:
 
 The validated staging run produced:
 
-```text
+```bash
 5 passed
 ```
 
