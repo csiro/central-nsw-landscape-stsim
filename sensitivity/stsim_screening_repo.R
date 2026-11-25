@@ -53,7 +53,7 @@ suppressPackageStartupMessages({
 # 0) Analysis settings
 # ----------------------------------------------------------------------------
 
-lib_path <- file.path(getwd(), "NSW_Nonspatial.ssim")
+lib_path <- file.path(getwd(), "model", "NSW_Nonspatial_release.ssim")
 baseline_name <- "Sensitivity_Non_spatial"
 
 min_timestep <- 1L
