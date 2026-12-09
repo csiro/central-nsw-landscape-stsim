@@ -31,7 +31,9 @@ Externally sourced datasets should normally be obtained from their original cust
 - Source file used by the reconstruction workflow: `NRM_regions_2020.shp`
 - Selection: Central Tablelands and Central West regions.
 - Derived boundary: intersection of the selected NRM regions with IBRA subregions `NSS1` and `NSS2`.
-- Redistribution decision: point users to the custodian source unless redistribution permission is confirmed.
+- Source licence: Creative Commons Attribution 4.0 International (CC BY 4.0), as recorded in the CSIRO IP due diligence register.
+- Attribution: Required. The original source and any modifications must be identified when distributing derived material.
+- Distribution approach: Users will be directed to the authoritative source. Inclusion of prepared derivatives in DAP will be determined separately.
 
 ## Land use
 
@@ -49,7 +51,9 @@ Externally sourced datasets should normally be obtained from their original cust
   - detailed classes were grouped to broader modelling classes by rounding source codes down to the nearest multiple of ten.
 - Prepared canonical input: `data/intermediate/CLUM_NSS_CTCW_Ag_Riv.tif`
 - Regression reference: `data/reference/CLUM_NSS_CTCW_Ag_Riv_reference.tif`
-- Redistribution decision: confirm whether the prepared subset can be released. Otherwise, provide reconstruction instructions, the source citation, and a checksum for the source raster used.
+- Source licence: Creative Commons Attribution 4.0 International (CC BY 4.0), as recorded in the CSIRO IP due diligence register.
+- Attribution: Required. The original source and any modifications must be identified when distributing derived material.
+- Distribution approach: Users will be directed to the authoritative source. Inclusion of prepared derivatives in DAP will be determined separately.
 
 ## Vegetation
 
@@ -66,7 +70,9 @@ Externally sourced datasets should normally be obtained from their original cust
   - retained Major Vegetation Subgroup values 8, 9, 10, 18, 19, 47, 48, 53, 59, and 65;
   - vectorised retained cells;
   - merged with the prepared CLUM vector, with CLUM taking precedence in overlapping areas.
-- Redistribution decision: point users to the custodian source unless redistribution permission is confirmed.
+* Source licence: Creative Commons Attribution 4.0 International (CC BY 4.0), as recorded in the CSIRO IP due diligence register.
+- Attribution: Required. The original source and any modifications must be identified when distributing derived material.
+- Distribution approach: Users will be directed to the authoritative source. Inclusion of prepared derivatives in DAP will be determined separately.
 
 ## Habitat condition
 
@@ -89,7 +95,9 @@ Externally sourced datasets should normally be obtained from their original cust
   - 0.16 to less than 0.30: code 24;
   - 0.07 to less than 0.16: code 11;
   - values below 0.07, and woodland pixels without finite HCAS values, retain generic woodland code 20.
-- Redistribution decision: assess the HCAS collection licence before releasing the prepared subset. Where release is not permitted, provide the DAP source link and preparation instructions.
+- Source licence: Creative Commons Attribution 4.0 International (CC BY 4.0), as recorded in the CSIRO IP due diligence register.
+- Attribution: Required. The original source and any modifications must be identified when distributing derived material.
+- Distribution approach: Users will be directed to the authoritative source. Inclusion of prepared derivatives in DAP will be determined separately.
 
 ## Wetlands
 
@@ -105,7 +113,9 @@ Externally sourced datasets should normally be obtained from their original cust
   - retained features classified as `Floodplain Wetland`;
   - wetland polygons took precedence over underlying land-use polygons;
   - agricultural land use overlapping floodplain wetlands was classified as cropped wetland.
-- Redistribution decision: point users to the custodian source unless redistribution permission is confirmed.
+- Source licence: Creative Commons Attribution 4.0 International (CC BY 4.0), as recorded in the CSIRO IP due diligence register.
+- Attribution: Required. The original source and any modifications must be identified when distributing derived material.
+- Distribution approach: Users will be directed to the authoritative source. Inclusion of prepared derivatives in DAP will be determined separately.
 
 ## Salinity
 
@@ -125,7 +135,9 @@ Externally sourced datasets should normally be obtained from their original cust
   - code 299 for other valid classes in the filtered CLUM raster;
   - code 0 for NoData;
   - aligned to the canonical EPSG:28356 state-raster grid using nearest-neighbour resampling.
-- Redistribution decision: point users to the custodian source unless redistribution permission is confirmed.
+- Source licence: Creative Commons Attribution 4.0 International (CC BY 4.0), as recorded in the CSIRO IP due diligence register.
+- Attribution: Required. The original source and any modifications must be identified when distributing derived material.
+- Distribution approach: Users will be directed to the authoritative source. Inclusion of prepared derivatives in DAP will be determined separately.
 
 ## River condition
 
@@ -142,7 +154,9 @@ Externally sourced datasets should normally be obtained from their original cust
   - applied to river and channel features;
   - where a river polygon intersected multiple RCI polygons, selected the category with the greatest positive-area overlap;
   - calculated overlap areas in Australian Albers, EPSG:3577.
-- Redistribution decision: point users to the custodian source. The prepared GeoPackage should only be released if extraction and redistribution conditions permit it.
+- Source licence: Creative Commons Attribution 4.0 International (CC BY 4.0), as recorded in the CSIRO IP due diligence register.
+- Attribution: Required. The original source and any modifications must be identified when distributing derived material.
+- Distribution approach: Users will be directed to the authoritative source. Inclusion of prepared derivatives in DAP will be determined separately.
 
 ## Travelling Stock Reserves
 
@@ -159,7 +173,9 @@ Externally sourced datasets should normally be obtained from their original cust
   - assigned the state class `Eucalypt woodland:TSRs and road reserves`;
   - applied with highest precedence during canonical state-raster generation.
 - Prepared canonical input: `data/intermediate/TSRs.gpkg`
-- Redistribution decision: confirm whether the clipped derivative can be released. Otherwise, provide the source link and clipping instructions.
+- Source licence: Creative Commons Attribution 4.0 International (CC BY 4.0), as recorded in the CSIRO IP due diligence register.
+- Attribution: Required. The original source and any modifications must be identified when distributing derived material.
+- Distribution approach: Users will be directed to the authoritative source. Inclusion of prepared derivatives in DAP will be determined separately.
 
 ## Rainfall
 
@@ -193,7 +209,10 @@ Externally sourced datasets should normally be obtained from their original cust
   - created the `Historic rainfall` distribution for secondary-stratum IDs 101, 102, and 103;
   - produced 93 distribution rows, comprising 31 years for each of three rainfall zones.
 - Canonical distribution reference: `data/reference/rainfall_distribution_3_zones_reference.csv`
-- Redistribution decision: confirm INDRA attribution, licence, and redistribution conditions before releasing `rainfall_points_data.csv`. If redistribution is not permitted, document the acquisition parameters and provide the derived distribution only if that derivative is permitted.
+- Source licence: CSIRO Data License Agreement.
+- Licence status: Recorded in the CSIRO IP due diligence register.
+- Redistribution of derived rainfall data: Requires confirmation against the applicable agreement.
+- Data contact: indra@csiro.au
 
 ## Independent land-cover validation
 
@@ -208,7 +227,9 @@ Externally sourced datasets should normally be obtained from their original cust
   - tiles were merged;
   - the mosaic was clipped to the case-study boundary;
   - the clipped raster was used as the independent reference in `validation/validate_dea_landcover.py`.
-- Redistribution decision: do not redistribute the prepared DEA mosaic until the product licence has been checked. Prefer directing users to the authoritative DEA product and documenting the QGIS preparation.
+- Source licence: Creative Commons Attribution 4.0 International (CC BY 4.0), as recorded in the CSIRO IP due diligence register.
+- Attribution: Required. The original source and any modifications must be identified when distributing derived material.
+- Distribution approach: Users will be directed to the authoritative source. Inclusion of prepared derivatives in DAP will be determined separately.
 
 ## Canonical study-derived inputs
 

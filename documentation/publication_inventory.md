@@ -25,9 +25,11 @@ Large spatial files, ST-Sim libraries, generated outputs, externally sourced
 raw data, caches, and regression rasters will not be tracked as ordinary Git
 files.
 
+Source-code licence: GNU General Public License version 3 or later (GPL-3.0-or-later), approved by CSIRO.
+
 ## DAP software and data release
 
-The proposed DAP package will contain, subject to licence review:
+The proposed DAP package will contain:
 
 #### ST-Sim models
 
@@ -87,6 +89,13 @@ The release documentation will instead provide:
 - spatial or temporal subset used;
 - preparation steps;
 - corresponding study-derived output.
+### Third-party data licence review
+
+The CSIRO IP due diligence register records ten source datasets under CC BY 4.0 and INDRA rainfall observations under a CSIRO Data License Agreement.
+
+Original externally sourced datasets will be linked to their authoritative custodians rather than redistributed in the code repository.
+
+Prepared derivatives may be included in the DAP collection where their source licences and applicable CSIRO release conditions permit. The INDRA-derived rainfall data require separate confirmation.
 
 ## Spatial-input filename crosswalk
 
@@ -133,7 +142,6 @@ are not part of the proposed public release.
 - Whether the prepared DEA validation mosaic can be released.
 - Whether the study-derived state-class vector and regression rasters can be
   released under the proposed DAP licence.
-- Which open-source licence CSIRO approves for the source code.
 - Whether the two release-copy ST-Sim libraries contain embedded or referenced
   source-derived material requiring additional attribution or release
   permission.
