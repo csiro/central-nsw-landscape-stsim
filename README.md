@@ -5,9 +5,11 @@ model inputs and sensitivity analyses reported in the associated paper.
 
 ## Repository status
 
-This repository is being prepared for publication. Public release of model
-libraries and prepared spatial derivatives remains subject to CSIRO review and
-source-data licence checks.
+CSIRO has approved the public release of this research software.
+
+The repository contains the source code, tests, and documentation supporting the associated publication. The spatial and non-spatial ST-Sim model libraries and approved supporting data are distributed separately through the CSIRO Data Access Portal.
+
+The software is provided as research code, without a commitment to ongoing maintenance or user support.
 
 ## Overview
 
@@ -31,7 +33,7 @@ library and associated transition reference table.
 
 ## Repository structure
 
-```bash
+```text
 .
 |-- README.md
 |-- generate_model_inputs.py
@@ -211,7 +213,7 @@ separately. It is not distributed with this repository.
    process.
 6. Ensure that your SyncroSim licence permits your intended use.
 
-Detailed installation instructions are available in the
+Detailed installation instructions are available in the 
 [SyncroSim documentation](https://docs.syncrosim.com/install/inst_windows.html).
 
 #### Installing ST-Sim
@@ -230,7 +232,7 @@ The reported analysis used ST-Sim 4.5.1. Users reproducing the analysis
 should use this version where available, rather than assuming that
 results will be identical with newer versions.
 
-See the [SyncroSim package installation guide](https://docs.syncrosim.com/learn/packages_manager.html)
+See the [SyncroSim package installation guide](https://docs.syncrosim.com/learn/packages_manager.html) 
 for further instructions, including installation from downloaded
 package files.
 
@@ -290,12 +292,16 @@ documented in:
 - `documentation/publication_inventory.md`
 - `documentation/stsim_model_inventory.md`
 
+The source datasets were reviewed as part of CSIRO's software-release due diligence. Most are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0), which permits reuse and adaptation subject to attribution requirements. INDRA rainfall observations are subject to a separate CSIRO Data License Agreement.
+
+Source attribution, dataset versions, preparation methods, and licensing information are documented in `documentation/input_provenance.md`.
+
 ## Required data placement
 
 After obtaining the DAP release package, place the prepared inputs and
 regression references in the following locations.
 
-```bash
+```text
 data/
 |-- intermediate/
 |   |-- CLUM_NSS_CTCW_Ag_Riv.tif
@@ -417,3 +423,11 @@ artefacts, and spatial-input references.
 The complete ST-Sim simulations were not rerun after cleaning the release
 copies. The unchanged original libraries are retained internally for
 provenance.
+
+## Licence
+
+This source code is licensed under the GNU General Public License, version 3 or later (GPL-3.0-or-later).
+
+See the `LICENSE.txt` file for the full licence terms.
+
+SyncroSim/ST-Sim and separately installed software dependencies remain subject to their respective licences.
