@@ -19,14 +19,12 @@ The GitHub repository will contain:
 - software environment specifications
 - citation metadata
 - licence
-- data-directory placeholders
 
 Large spatial files, ST-Sim libraries, generated outputs, externally sourced
 raw data, caches, and regression rasters will not be tracked as ordinary Git
-files.
+files. The raster and model files are available in the data repository located at https://doi.org/10.25919/yfn1-2109.
 
-Source-code licence: GNU General Public License version 3 or later (GPL-3.0-or-later), approved by CSIRO.
-
+Source-code licence: GNU General Public License version 3 or later (GPL-3.0-or-later).
 ## DAP software and data release
 
 The proposed DAP package will contain:
@@ -91,11 +89,11 @@ The release documentation will instead provide:
 - corresponding study-derived output.
 ### Third-party data licence review
 
-The CSIRO IP due diligence register records ten source datasets under CC BY 4.0 and INDRA rainfall observations under a CSIRO Data License Agreement.
+There are ten source datasets under CC BY 4.0, and the INDRA rainfall observations under a CSIRO Data License Agreement.
 
 Original externally sourced datasets will be linked to their authoritative custodians rather than redistributed in the code repository.
 
-Prepared derivatives may be included in the DAP collection where their source licences and applicable CSIRO release conditions permit. The INDRA-derived rainfall data require separate confirmation.
+The raster and model files are available in the data repository located at https://doi.org/10.25919/yfn1-2109.
 
 ## Spatial-input filename crosswalk
 
@@ -130,20 +128,3 @@ versions. Different filenames do not imply different raster contents.
 
 The unchanged original libraries are retained internally for provenance and
 are not part of the proposed public release.
-
-### Outstanding release decisions
-
-- Whether the filtered CLUM derivative and regression reference can be included
-  in the public DAP collection.
-- Whether the prepared HCAS subset can be included in the public DAP collection.
-- Whether the clipped TSR GeoPackage can be included in the public DAP
-  collection.
-- Whether `rainfall_points_data.csv` can be released under the INDRA data terms.
-- Whether the prepared DEA validation mosaic can be released.
-- Whether the study-derived state-class vector and regression rasters can be
-  released under the proposed DAP licence.
-- Whether the two release-copy ST-Sim libraries contain embedded or referenced
-  source-derived material requiring additional attribution or release
-  permission.
-- Whether DAP should contain the generated files under `data/processed/` or
-  only the inputs, references, model libraries, and code-release snapshot.
