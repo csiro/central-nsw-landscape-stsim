@@ -2,7 +2,7 @@
 
 This document records the source datasets, preparation steps, derived inputs, and redistribution questions for the spatial and rainfall inputs used in the ST-Sim models.
 
-The proposed public release model files are:
+The public release model files are:
 
 - `model/NSW_Spatial_release.ssim`: spatial ST-Sim model.
 - `model/NSW_Nonspatial_release.ssim`: non-spatial ST-Sim model used for screening and Morris sensitivity analysis.
