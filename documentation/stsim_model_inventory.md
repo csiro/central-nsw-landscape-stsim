@@ -12,6 +12,8 @@ dependencies of the retained final scenarios.
 
 The original model libraries remain unchanged as internal provenance copies.
 
+The raster and model files are available in the data repository located at https://doi.org/10.25919/yfn1-2109.
+
 ## Spatial model
 
 ### Terminology
@@ -44,8 +46,6 @@ The legacy non-spatial sensitivity scenario was removed from the spatial release
 - Coordinate reference system: GDA94 / MGA Zone 56, EPSG:28356
 - External file paths present: No absolute paths were visible in the full-dataset initial-conditions table; not verified across all datasheets
 - Spatial-input storage: Four relative raster filenames are displayed; whether the raster contents are embedded was not conclusively verified
-- Local or private paths requiring removal: Not yet verified
-- Notes: Embedded spatial-input filenames predate the cleaned repository workflow. The cleaned code reproduces the corresponding validated inputs under different filenames. A filename crosswalk is required.
 
 #### Spatial inputs
 
@@ -74,9 +74,7 @@ the library interface does not establish whether the raster contents are fully e
 | State classes | `EARWSR_classified_90m_V2.tif` | `SWS_state_class_epsg28356.tif` | Exact regression match |
 | Age raster | None specified | None | Not used |
 
-- External file paths present: No absolute paths visible in the full-dataset initial-conditions table. Four relative raster filenames are displayed.
-- Embedded model inputs: Not conclusively verified.
-- External files recommended for release: The four validated raster inputs corresponding to the filenames displayed in SyncroSim.
+The raster and model files are available in the data repository located at https://doi.org/10.25919/yfn1-2109.
 
 ### Spatial raster configuration
 
@@ -88,8 +86,6 @@ The full-dataset initial-conditions scenario displays:
 - valid cells: 3,628,203;
 - cell area: 0.8608 hectares;
 - total valid area: 3,123,224.7060 hectares.
-
-The displayed raster filenames are relative filenames without visible drive letters, usernames, or network paths.
 
 ### Spatial SyncroSim scenario tree
 
@@ -196,11 +192,12 @@ below is the SyncroSim identifier displayed in the library.
 
 ### Temporal and tabular inputs
 
+the raster and model files are available in the data repository located at https://doi.org/10.25919/yfn1-2109.
+
 - Rainfall distribution: `Historic rainfall`, with 31 annual values for each of rainfall regions 101, 102, and 103
 - Rainfall distribution multiplier: multiplier 1; samples `Historic rainfall` by iteration and timestep
 - Transition probabilities: Embedded in the ST-Sim library; exact table not yet inventoried
 - Transition targets: The superseded `[18] Rainfall transition targets - don't use` component remains in the library but is not included in either final merged run; other transition targets are listed in the merged dependencies above
-- Other datafeeds: Not yet verified
 
 ## Non-spatial model
 
@@ -223,11 +220,4 @@ below is the SyncroSim identifier displayed in the library.
 - Release-copy validation: Scenario and transition-table structure checked; full model execution not repeated
 - Notes: SyncroSim was unstable during the release audit. The original library remains unchanged, and all cleaning was performed on the release copy.
 
-### Release decisions
 
-- Stored spatial results: Retain the final results under merged run scenarios `[173]` and `[174]`.
-- Temporary or diagnostic scenarios: Retained except for the legacy non-spatial sensitivity scenario removed from the spatial release copy.
-- External paths: Four relative raster filenames are documented; no absolute paths were visible in the inspected initial-conditions table.
-- Clean-machine execution: Not verified.
-- Redistribution restrictions: Require review for the ST-Sim libraries and the prepared spatial derivatives.
-- Full post-cleaning rerun: Not performed.
