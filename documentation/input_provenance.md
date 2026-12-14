@@ -9,7 +9,7 @@ The proposed public release model files are:
 
 The unchanged original model libraries are retained internally for provenance.
 
-Externally sourced datasets should normally be obtained from their original custodians. Copies of original source datasets are not intended for redistribution through this repository. Prepared derivatives will be assessed separately for release through the CSIRO Data Access Portal.
+Externally sourced datasets should normally be obtained from their original custodians. Copies of original source datasets are not intended for redistribution through this repository. The raster and model files are available in the data repository located at https://doi.org/10.25919/yfn1-2109.
 
 ## Study-area boundary
 
@@ -20,7 +20,6 @@ Externally sourced datasets should normally be obtained from their original cust
 - Source: [IBRA Version 7 subregions](https://datasets.seed.nsw.gov.au/dataset/interim-biogeographic-regionalisation-for-australia-ibra-version-7-subregions)
 - Source file used by the reconstruction workflow: `ibra7_subregions.shp`
 - Selection: NSW Southwestern Slopes subregions `NSS1` and `NSS2`.
-- Redistribution decision: point users to the custodian source unless redistribution permission is confirmed.
 
 ### Natural Resource Management Regions
 
@@ -31,9 +30,7 @@ Externally sourced datasets should normally be obtained from their original cust
 - Source file used by the reconstruction workflow: `NRM_regions_2020.shp`
 - Selection: Central Tablelands and Central West regions.
 - Derived boundary: intersection of the selected NRM regions with IBRA subregions `NSS1` and `NSS2`.
-- Source licence: Creative Commons Attribution 4.0 International (CC BY 4.0), as recorded in the CSIRO IP due diligence register.
-- Attribution: Required. The original source and any modifications must be identified when distributing derived material.
-- Distribution approach: Users will be directed to the authoritative source. Inclusion of prepared derivatives in DAP will be determined separately.
+- Source licence: Creative Commons Attribution 4.0 International (CC BY 4.0).
 
 ## Land use
 
@@ -51,9 +48,7 @@ Externally sourced datasets should normally be obtained from their original cust
   - detailed classes were grouped to broader modelling classes by rounding source codes down to the nearest multiple of ten.
 - Prepared canonical input: `data/intermediate/CLUM_NSS_CTCW_Ag_Riv.tif`
 - Regression reference: `data/reference/CLUM_NSS_CTCW_Ag_Riv_reference.tif`
-- Source licence: Creative Commons Attribution 4.0 International (CC BY 4.0), as recorded in the CSIRO IP due diligence register.
-- Attribution: Required. The original source and any modifications must be identified when distributing derived material.
-- Distribution approach: Users will be directed to the authoritative source. Inclusion of prepared derivatives in DAP will be determined separately.
+- Source licence: Creative Commons Attribution 4.0 International (CC BY 4.0).
 
 ## Vegetation
 
@@ -70,9 +65,7 @@ Externally sourced datasets should normally be obtained from their original cust
   - retained Major Vegetation Subgroup values 8, 9, 10, 18, 19, 47, 48, 53, 59, and 65;
   - vectorised retained cells;
   - merged with the prepared CLUM vector, with CLUM taking precedence in overlapping areas.
-* Source licence: Creative Commons Attribution 4.0 International (CC BY 4.0), as recorded in the CSIRO IP due diligence register.
-- Attribution: Required. The original source and any modifications must be identified when distributing derived material.
-- Distribution approach: Users will be directed to the authoritative source. Inclusion of prepared derivatives in DAP will be determined separately.
+* Source licence: Creative Commons Attribution 4.0 International (CC BY 4.0).
 
 ## Habitat condition
 
@@ -95,9 +88,7 @@ Externally sourced datasets should normally be obtained from their original cust
   - 0.16 to less than 0.30: code 24;
   - 0.07 to less than 0.16: code 11;
   - values below 0.07, and woodland pixels without finite HCAS values, retain generic woodland code 20.
-- Source licence: Creative Commons Attribution 4.0 International (CC BY 4.0), as recorded in the CSIRO IP due diligence register.
-- Attribution: Required. The original source and any modifications must be identified when distributing derived material.
-- Distribution approach: Users will be directed to the authoritative source. Inclusion of prepared derivatives in DAP will be determined separately.
+- Source licence: Creative Commons Attribution 4.0 International (CC BY 4.0).
 
 ## Wetlands
 
@@ -113,9 +104,7 @@ Externally sourced datasets should normally be obtained from their original cust
   - retained features classified as `Floodplain Wetland`;
   - wetland polygons took precedence over underlying land-use polygons;
   - agricultural land use overlapping floodplain wetlands was classified as cropped wetland.
-- Source licence: Creative Commons Attribution 4.0 International (CC BY 4.0), as recorded in the CSIRO IP due diligence register.
-- Attribution: Required. The original source and any modifications must be identified when distributing derived material.
-- Distribution approach: Users will be directed to the authoritative source. Inclusion of prepared derivatives in DAP will be determined separately.
+- Source licence: Creative Commons Attribution 4.0 International (CC BY 4.0).
 
 ## Salinity
 
@@ -135,9 +124,7 @@ Externally sourced datasets should normally be obtained from their original cust
   - code 299 for other valid classes in the filtered CLUM raster;
   - code 0 for NoData;
   - aligned to the canonical EPSG:28356 state-raster grid using nearest-neighbour resampling.
-- Source licence: Creative Commons Attribution 4.0 International (CC BY 4.0), as recorded in the CSIRO IP due diligence register.
-- Attribution: Required. The original source and any modifications must be identified when distributing derived material.
-- Distribution approach: Users will be directed to the authoritative source. Inclusion of prepared derivatives in DAP will be determined separately.
+- Source licence: Creative Commons Attribution 4.0 International (CC BY 4.0).
 
 ## River condition
 
@@ -154,9 +141,7 @@ Externally sourced datasets should normally be obtained from their original cust
   - applied to river and channel features;
   - where a river polygon intersected multiple RCI polygons, selected the category with the greatest positive-area overlap;
   - calculated overlap areas in Australian Albers, EPSG:3577.
-- Source licence: Creative Commons Attribution 4.0 International (CC BY 4.0), as recorded in the CSIRO IP due diligence register.
-- Attribution: Required. The original source and any modifications must be identified when distributing derived material.
-- Distribution approach: Users will be directed to the authoritative source. Inclusion of prepared derivatives in DAP will be determined separately.
+- Source licence: Creative Commons Attribution 4.0 International (CC BY 4.0).
 
 ## Travelling Stock Reserves
 
@@ -173,9 +158,7 @@ Externally sourced datasets should normally be obtained from their original cust
   - assigned the state class `Eucalypt woodland:TSRs and road reserves`;
   - applied with highest precedence during canonical state-raster generation.
 - Prepared canonical input: `data/intermediate/TSRs.gpkg`
-- Source licence: Creative Commons Attribution 4.0 International (CC BY 4.0), as recorded in the CSIRO IP due diligence register.
-- Attribution: Required. The original source and any modifications must be identified when distributing derived material.
-- Distribution approach: Users will be directed to the authoritative source. Inclusion of prepared derivatives in DAP will be determined separately.
+- Source licence: Creative Commons Attribution 4.0 International (CC BY 4.0).
 
 ## Rainfall
 
@@ -210,9 +193,6 @@ Externally sourced datasets should normally be obtained from their original cust
   - produced 93 distribution rows, comprising 31 years for each of three rainfall zones.
 - Canonical distribution reference: `data/reference/rainfall_distribution_3_zones_reference.csv`
 - Source licence: CSIRO Data License Agreement.
-- Licence status: Recorded in the CSIRO IP due diligence register.
-- Redistribution of derived rainfall data: Requires confirmation against the applicable agreement.
-- Data contact: indra@csiro.au
 
 ## Independent land-cover validation
 
@@ -227,9 +207,7 @@ Externally sourced datasets should normally be obtained from their original cust
   - tiles were merged;
   - the mosaic was clipped to the case-study boundary;
   - the clipped raster was used as the independent reference in `validation/validate_dea_landcover.py`.
-- Source licence: Creative Commons Attribution 4.0 International (CC BY 4.0), as recorded in the CSIRO IP due diligence register.
-- Attribution: Required. The original source and any modifications must be identified when distributing derived material.
-- Distribution approach: Users will be directed to the authoritative source. Inclusion of prepared derivatives in DAP will be determined separately.
+- Source licence: Creative Commons Attribution 4.0 International (CC BY 4.0).
 
 ## Canonical study-derived inputs
 
@@ -242,24 +220,4 @@ The following files are study-derived inputs or regression references rather tha
 - `data/reference/rainfall_secondary_stratum_3_zones_reference.tif`
 - `data/reference/rainfall_distribution_3_zones_reference.csv`
 
-Release of each derived file remains subject to the licence and redistribution conditions of its source datasets.
-
-### Outstanding provenance and release checks
-
-The following checks must be resolved before the public DAP release:
-
-- Confirm the authoritative INDRA dataset title, version, citation, licence, and
-  redistribution conditions.
-- Confirm whether `rainfall_points_data.csv` may be redistributed.
-- Confirm redistribution conditions for the prepared HCAS subset.
-- Confirm redistribution conditions for the filtered CLUM raster and its
-  regression reference.
-- Confirm redistribution conditions for the clipped TSR GeoPackage.
-- Confirm whether the prepared DEA validation mosaic may be redistributed.
-- Confirm whether the study-derived state-class vector and regression rasters
-  may be released under the proposed DAP licence.
-- Record source-file access dates and checksums where these can be recovered.
-- Record the final DAP inclusion decision for each prepared derivative.
-
-Original externally sourced datasets will not be redistributed. Users will be
-directed to the authoritative custodian sources.
+The raster and model files are available in the data repository located at https://doi.org/10.25919/yfn1-2109.
